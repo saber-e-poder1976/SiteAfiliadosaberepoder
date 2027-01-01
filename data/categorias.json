@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T19:38:25.778298+00:00",
+  "updated_at": "2027-01-01T19:35:08.130508+00:00",
   "categories": [
     {
       "nome": "Beleza e Skincare",
@@ -15,52 +15,52 @@
     {
       "nome": "Outros",
       "slug": "outros",
-      "quantidade": 1312
+      "quantidade": 1286
     },
     {
       "nome": "Bebê e Infantil",
       "slug": "bebe-e-infantil",
-      "quantidade": 1174
+      "quantidade": 1183
     },
     {
       "nome": "Moda e Acessórios",
       "slug": "moda-e-acessorios",
-      "quantidade": 1144
+      "quantidade": 1147
     },
     {
       "nome": "Tecnologia",
       "slug": "tecnologia",
-      "quantidade": 1001
+      "quantidade": 988
     },
     {
       "nome": "Esportes e Lazer",
       "slug": "esportes-e-lazer",
-      "quantidade": 601
+      "quantidade": 596
     },
     {
       "nome": "Livros e Papelaria",
       "slug": "livros-e-papelaria",
-      "quantidade": 544
+      "quantidade": 554
     },
     {
       "nome": "Alimentos e Bebidas",
       "slug": "alimentos-e-bebidas",
-      "quantidade": 421
-    },
-    {
-      "nome": "Pets",
-      "slug": "pets",
-      "quantidade": 313
+      "quantidade": 434
     },
     {
       "nome": "Saúde e Bem-estar",
       "slug": "saude-e-bem-estar",
-      "quantidade": 305
+      "quantidade": 327
+    },
+    {
+      "nome": "Pets",
+      "slug": "pets",
+      "quantidade": 303
     },
     {
       "nome": "Hobbies e Coleções",
       "slug": "hobbies-e-colecoes",
-      "quantidade": 185
+      "quantidade": 182
     }
   ]
 }
